@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <inset
+            android:insetTop="3dp"
+            android:insetBottom="3dp">
+            <shape android:shape="rectangle">
+                <solid android:color="#FF3A3A3F" />
+            </shape>
+        </inset>
+    </item>
+    <item android:id="@android:id/progress">
+        <clip android:clipOrientation="horizontal" android:gravity="left">
+            <inset
+                android:insetTop="3dp"
+                android:insetBottom="3dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="#FFEC4141" />
+                </shape>
+            </inset>
+        </clip>
+    </item>
+</layer-list>

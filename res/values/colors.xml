@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 网易云车机版风格：纯黑底 + 云村红 -->
+    <color name="bg">#FF000000</color>
+    <color name="bg_top">#FF0A0A0C</color>
+    <color name="bg_bottom">#FF000000</color>
+    <color name="panel">#FF1C1C1E</color>
+    <color name="card">#FF161618</color>
+    <color name="card_pressed">#FF2A2A2E</color>
+    <color name="card_active">#FF222226</color>
+    <color name="stroke">#FF2A2A2E</color>
+    <color name="accent">#FFEC4141</color>
+    <color name="accent_light">#FFFF5B5B</color>
+    <color name="accent_dark">#FFC20C0C</color>
+    <color name="gold">#FFEC4141</color>
+    <color name="text_primary">#FFF5F5F7</color>
+    <color name="text_secondary">#FFA1A1A9</color>
+    <color name="text_muted">#FF6C6C74</color>
+    <color name="nc_blue">#FF2E6BE6</color>
+    <color name="nc_purple">#FF4B55C7</color>
+    <color name="nc_red">#FFCF3B42</color>
+</resources>

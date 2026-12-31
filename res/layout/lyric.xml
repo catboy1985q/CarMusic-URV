@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/nc_lyric_bg">
+
+    <LinearLayout
+        android:id="@+id/lyric_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="10dp"
+        android:paddingRight="0dp"
+        android:background="@drawable/nc_top">
+
+        <ImageButton
+            android:id="@+id/lyric_top_back"
+            android:layout_width="44dp"
+            android:layout_height="40dp"
+            android:background="@null"
+            android:padding="0dp"
+            android:scaleType="center" />
+
+        <ImageView
+            android:id="@+id/lyric_icon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginLeft="6dp"
+            android:layout_marginRight="8dp"
+            android:contentDescription="@string/app_name" />
+
+        <TextView
+            android:id="@+id/lyric_song"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="@color/text_primary"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:singleLine="true"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/lyric_size_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:gravity="center"
+            android:text="26sp"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:id="@+id/lyric_size_group"
+            android:layout_width="104dp"
+            android:layout_height="30dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <Button
+                android:id="@+id/lyric_size_down"
+                style="@style/CarButton"
+                android:layout_width="0dp"
+                android:layout_height="30dp"
+                android:layout_weight="1"
+                android:background="@drawable/nc_action_bg"
+                android:clickable="false"
+                android:focusable="false"
+                android:gravity="center"
+                android:paddingLeft="0dp"
+                android:paddingRight="0dp"
+                android:text="A-"
+                android:textColor="#FFFFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/lyric_size_up"
+                style="@style/CarButton"
+                android:layout_width="0dp"
+                android:layout_height="30dp"
+                android:layout_weight="1"
+                android:background="@drawable/nc_action_bg"
+                android:clickable="false"
+                android:focusable="false"
+                android:gravity="center"
+                android:paddingLeft="0dp"
+                android:paddingRight="0dp"
+                android:text="A+"
+                android:textColor="#FFFFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/lyric_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingLeft="28dp"
+        android:paddingRight="28dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:scrollbarStyle="outsideOverlay">
+
+        <TextView
+            android:id="@+id/lyric_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:lineSpacingExtra="14dp"
+            android:textColor="@color/text_primary"
+            android:textSize="26sp" />
+    </ScrollView>
+
+    <RelativeLayout
+        android:id="@+id/lyric_player_bar"
+        android:layout_width="match_parent"
+        android:layout_height="66dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/nc_bar">
+
+        <LinearLayout
+            android:id="@+id/lyric_controls"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentLeft="true"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingLeft="10dp">
+
+            <ImageButton
+                android:id="@+id/lyric_prev"
+                android:layout_width="52dp"
+                android:layout_height="46dp"
+                android:background="@null"
+                android:padding="0dp"
+                android:scaleType="center" />
+
+            <ImageButton
+                android:id="@+id/lyric_play"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginLeft="6dp"
+                android:layout_marginRight="6dp"
+                android:background="@drawable/nc_circle_red"
+                android:padding="0dp"
+                android:scaleType="center" />
+
+            <ImageButton
+                android:id="@+id/lyric_next"
+                android:layout_width="52dp"
+                android:layout_height="46dp"
+                android:background="@null"
+                android:padding="0dp"
+                android:scaleType="center" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lyric_right"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentRight="true"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingRight="6dp">
+
+            <ImageButton
+                android:id="@+id/lyric_mode"
+                android:layout_width="40dp"
+                android:layout_height="44dp"
+                android:background="@null"
+                android:padding="0dp"
+                android:scaleType="center" />
+
+            <ImageButton
+                android:id="@+id/lyric_fav"
+                android:layout_width="40dp"
+                android:layout_height="44dp"
+                android:background="@null"
+                android:padding="0dp"
+                android:scaleType="center" />
+
+            <ImageButton
+                android:id="@+id/lyric_back"
+                android:layout_width="44dp"
+                android:layout_height="46dp"
+                android:background="@null"
+                android:padding="0dp"
+                android:scaleType="center" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/lyric_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@+id/lyric_controls"
+            android:layout_toLeftOf="@+id/lyric_right"
+            android:layout_centerVertical="true"
+            android:gravity="center"
+            android:text="00:00 / 00:00"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+            android:singleLine="true" />
+
+        <SeekBar
+            android:id="@+id/lyric_seek"
+            android:layout_width="match_parent"
+            android:layout_height="9dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="1dp"
+            android:max="1000"
+            android:progress="0"
+            android:paddingLeft="0dp"
+            android:paddingRight="0dp"
+            android:progressDrawable="@drawable/nc_seek_thin"
+            android:thumb="@drawable/nc_thumb" />
+    </RelativeLayout>
+</LinearLayout>
